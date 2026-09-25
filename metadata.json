@@ -1,0 +1,6 @@
+{
+  "name": "ArogyaMitra AI",
+  "description": "Medical triage assistant and prescription simplified interpreter for Primary Healthcare Centers (PHCs) in South Asia/APAC",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
